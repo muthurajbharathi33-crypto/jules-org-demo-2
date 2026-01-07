@@ -2,7 +2,6 @@
   "name": "jules-org-demo-2",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
   "scripts": {
     "test": "vitest run",
     "demo:contract": "ts-node --project tsconfig-node.json demos/demo-contract.ts",
