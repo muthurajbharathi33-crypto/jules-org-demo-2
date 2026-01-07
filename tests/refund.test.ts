@@ -1,4 +1,5 @@
-import { refund } from "../services/refund-service/refund";
+import { refund } from "../services/refund-service/refund.js";
+import { describe, test, expect } from "vitest";
  
 describe("Refund logic", () => {
   test("refund returns same amount", () => {
