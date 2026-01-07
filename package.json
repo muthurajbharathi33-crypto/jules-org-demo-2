@@ -1,0 +1,27 @@
+{
+  "name": "jules-org-demo-2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "demo:contract": "ts-node demos/demo-contract.ts",
+    "demo:finance": "ts-node demos/demo-finance.ts",
+    "demo:coverage": "ts-node demos/demo-coverage.ts",
+    "demo:observability": "ts-node demos/demo-observability.ts",
+    "demo:cost": "ts-node demos/demo-cost.ts",
+    "demo:jira": "ts-node demos/demo-jira.ts",
+    "demo:docs": "ts-node demos/demo-docs.ts",
+    "demo:all": "pnpm demo:contract && pnpm demo:finance && pnpm demo:coverage && pnpm demo:observability && pnpm demo:cost && pnpm demo:jira && pnpm demo:docs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@types/node": "^25.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}
