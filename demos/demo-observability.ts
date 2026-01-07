@@ -1,4 +1,4 @@
-import { observability } from "../infra/observability/observability";
+import { observability } from "../infra/observability/observability.js";
  
 console.log("🔴 DEMO: Observability Illusion");
 console.log("Config:", observability);
